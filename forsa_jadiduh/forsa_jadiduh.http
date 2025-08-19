@@ -1,0 +1,6 @@
+@forsa_jadiduh_HostAddress = http://localhost:5274
+
+GET {{forsa_jadiduh_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
